@@ -93,11 +93,11 @@ textarea{width:100%;border:2px solid var(--ink);border-radius:12px;background:va
 :root{--ploskev:light-dark(#fff,#0d2f3b);--senca:0 1px 2px #0a2f3d14,0 10px 26px -14px #0a2f3d4d;--dvig:0 2px 4px #0a2f3d1f,0 20px 34px -16px #0a2f3d80;
 --karo:linear-gradient(#ffffff1c 1px,#0000 1px) 0 0/28px 28px,linear-gradient(90deg,#ffffff1c 1px,#0000 1px) 0 0/28px 28px}
 .vrh{border-bottom:1px solid var(--crta);gap:14px}
-.tema{flex:none;position:relative;display:flex;justify-content:space-between;align-items:center;width:76px;height:44px;padding:0 8px;border:0;background:none;cursor:pointer;isolation:isolate}
+.tema{flex:none;position:relative;display:flex;justify-content:space-between;align-items:center;width:76px;height:44px;padding:0 4px;border:0;background:none;cursor:pointer;isolation:isolate}
 .tema::before{content:"";position:absolute;inset:4px 0;border-radius:18px;background:var(--polje);box-shadow:inset 0 0 0 2px var(--crta);z-index:-2}
-.tema::after{content:"";position:absolute;left:4px;top:8px;width:28px;height:28px;border-radius:50%;background:var(--ru);z-index:-1;transition:transform .25s}
-.tema[aria-checked=true]::after{transform:translateX(40px);background:var(--temna)}.tema:hover::before{box-shadow:inset 0 0 0 2px var(--povez)}
-.tema svg{width:20px;flex:none}.tema svg :is(circle,path){fill:none!important;stroke:var(--ink)!important;stroke-width:2!important;stroke-linecap:round}
+.tema:hover::before{box-shadow:inset 0 0 0 2px var(--povez)}
+.tema svg{width:28px;height:28px;flex:none}.tema svg :is(circle,path){fill:none!important;stroke:var(--ink)!important;stroke-width:2!important;stroke-linecap:round}
+.tema svg .pod{stroke:none!important;opacity:0;transition:opacity .2s}.tema[aria-checked=false] svg:first-child .pod{fill:var(--ru)!important;opacity:1}.tema[aria-checked=true] svg:last-child .pod{fill:var(--temna)!important;opacity:1}
 .gumb{border-radius:12px;transition:transform .15s,box-shadow .15s,filter .15s}.gumb:not(.s,:disabled):hover{transform:translateY(-2px);box-shadow:0 8px 16px -8px #0a2f3d99}.gumb:not(:disabled):active{transform:translateY(1px);box-shadow:none}
 .junak{background:var(--karo),var(--glavna);padding-block:clamp(36px,6vw,80px)}
 .miza{border-width:2px;box-shadow:10px 10px 0 #0b4f6c}
