@@ -10,7 +10,7 @@ napake:[
 ['49 % učencev je zanikalo, da je okvir tretjina. Zakaj?',['Odgovarjali so, ali je celota razdeljena na tretjine.','Niso znali prešteti kvadratkov.','Okvir ni tretjina.','Zamenjali so tretjino in četrtino.'],'Vprašanje »Ali je del tretjina« so zamenjali z vprašanjem o razdelitvi celote.','okvir'],
 ['Zapis 3 + 2 = ? učenec bere »koliko je«. Katero pojmovanje enačaja je to?',['Procesno','Strukturno','Relacijsko','Simetrično'],'Enačaj razume kot ukaz za izračun, ne kot relacijo enakosti.']],
 cela:[
-['Koliko ničelnih parov moraš dodati, da z žetoni prikažeš 4 − (−3)?',['3','4','7','1'],'Odvzeti moraš 3 rumene žetone, zato dodaš 3 pare.'],
+['Koliko ničelnih parov moraš dodati, da z žetoni prikažeš 4 − (−3)?',['3','4','7','1'],'Odvzeti moraš 3 negativne žetone, zato dodaš 3 pare.'],
 ['Kateri model je najmanj uporaben za −4 − 3?',['Statični linearni model','Dvobarvni žetoni','Hoja z obračanjem','Preprosto gibanje v levo'],'Pokaže razdaljo 7, ne pa predznaka rezultata −7.','lin3'],
 ['V zapisu −(−5) je prvi minus:',['simetrična funkcija','unarna funkcija','binarna funkcija','znak za odštevanje'],'Označuje nasprotno vrednost števila −5.'],
 ['Pri računu 8 + (−6) z modelom hoje z obračanjem:',['gremo vzvratno, ne da bi se obrnili','se obrnemo in gremo naprej','se obrnemo in gremo vzvratno','gremo naprej'],'Seštevanje: brez obračanja. Negativno število: vzvratno.'],

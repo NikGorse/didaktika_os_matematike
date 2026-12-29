@@ -20,7 +20,7 @@ napake:[
 cela:[
 ['Trije pomeni znaka minus (Vlassis, Sajka)?','Unarna funkcija (predznak, objekt), binarna (odštevanje, proces), simetrična (nasprotna vrednost, proces).'],
 ['Količinski ali linearni model: kaj ju loči?','Količinski uporablja predmete nasprotne kakovosti (žetoni, denar), linearni metaforo gibanja (dvigalo, temperatura).'],
-['Kako z žetoni prikažeš 3 − (−2)?','3 rdeči žetoni. Dodamo ničlo: 2 para rdeči in rumeni. Odvzamemo 2 rumena. Ostane 5 rdečih.'],
+['Kako z žetoni prikažeš 3 − (−2)?','3 pozitivni žetoni. Dodamo ničlo: 2 para pozitiven in negativen. Odvzamemo 2 negativna. Ostane 5 pozitivnih.'],
 ['Kako se gibljemo pri 7 − (−2) v modelu z obračanjem?','Stojimo pri 7, se zaradi odštevanja obrnemo in gremo zaradi −2 vzvratno 2 koraka. Pridemo do 9.'],
 ['Kako statični linearni model prikaže a − b?','a in b sta točki na osi, rezultat je razdalja med njima (razlika).'],
 ['Glavna pomanjkljivost statičnega modela?','Razdalja ne pove predznaka. Pri −4 − 3 je razdalja 7, rezultat pa −7. Seštevanja ne ponazori.'],
